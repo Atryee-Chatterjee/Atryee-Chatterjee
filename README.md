@@ -1,59 +1,93 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=FFD700&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Atryee+Chatterjee;Full+Stack+Developer+%7C+MERN+%2B+AI;Building+Real-World+Apps;Turning+Ideas+into+Products" alt="Typing SVG" />
-</h1>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/atryee-chatterjee/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:atryeechatterjee31@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="35" alt="Gmail" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Atryee_Chatterjee/" target="_blank">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="35" alt="LeetCode" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.youtube.com/@AtryeeChatterjee" target="_blank">
-    <img src="https://cdn.simpleicons.org/youtube/FF3333" height="35" alt="YouTube" />
-  </a>
-</div>
+# Atryee Chatterjee
 
+**Full Stack Developer | MERN + AI**
 
+I build web applications and explore how software engineering, backend systems and AI come together to solve real-world problems.
 
-##  About Me
-- Currently working on: **Real-time systems with WebSockets**
-- Learning: **System Design & Advanced Backend Architecture**
-- Fun fact: **Late-night debugging > daytime coding**
+BCA '27 · Kolkata, India
 
-##  Tech Stack
+[LinkedIn](https://www.linkedin.com/in/atryee-chatterjee/) · [LeetCode](https://leetcode.com/u/Atryee_Chatterjee/) · [YouTube](https://www.youtube.com/@AtryeeChatterjee) · [Email](mailto:atryeechatterjee31@gmail.com)
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,flask,python,php,java,c,mongodb,mysql&perline=14" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express, Flask, Python, PHP, Java, C, MongoDB, and MySQL" />
-</div>
+---
 
-##  Featured Projects
-- **Zathura** - Full-stack accommodation booking platform *(Node.js, Express, MongoDB, Mapbox)* | [Demo](https://zathura.onrender.com/) | [Code](https://github.com/Atryee-Chatterjee/Zathura)
-- **AskMeMaybe** - AI-Powered RAG-Based PDF Question Answering System *(Python, Flask, FAISS, LLaMA 3)* | [Demo](https://askmemaybe.onrender.com/) | [Code](https://github.com/Atryee-Chatterjee/AskMeMaybe/)
-- **SpamNix** - AI-Powered Spam Detection System *(Flask, Python, Scikit-learn, NLTK)* | [Demo](https://spamnix.onrender.com/) | [Code](https://github.com/Atryee-Chatterjee/SpamNix)
+### 01 / Currently
 
+- Building: Real-time applications with WebSockets.
+- Exploring: System Design and Advanced Backend Architecture.
+- Practising: Data Structures & Algorithms in Java.
+- Interested in: Full-stack engineering, AI-powered applications and scalable backend systems.
 
-##  GitHub Stats & Activity
+### 02 / Selected Builds
+
+**Zathura** — Full-stack Accommodation Platform
+
+An accommodation booking platform with authentication, property management and location-based discovery.
+
+`Node.js` `Express` `MongoDB` `Mapbox`
+
+[Live Demo](https://zathura.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/Zathura)
+
+**AskMeMaybe** — AI-Powered PDF Assistant
+
+A Retrieval-Augmented Generation application that allows users to interact with PDF documents through natural language questions.
+
+`Python` `Flask` `FAISS` `LLaMA 3`
+
+[Live Demo](https://askmemaybe.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/AskMeMaybe)
+
+**SpamNix** — Intelligent Spam Detection
+
+A machine-learning application that classifies messages using natural language processing and traditional ML algorithms.
+
+`Python` `Flask` `Scikit-learn` `NLTK`
+
+[Live Demo](https://spamnix.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/SpamNix)
+
+### 03 / Experience
+
+**Web Developer Associate — Travarsa Private Limited**
+
+*July 2025 – October 2025*
+
+- Developed web applications using Flask, PHP and WordPress.
+- Worked on API integration, frontend development and machine-learning-based applications.
+- Received the Top Performer Award.
+
+### 04 / Technologies
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
+
+**Backend**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,python,php)
+
+**Languages & Databases**
+
+![Languages and Databases](https://skillicons.dev/icons?i=java,c,mongodb,mysql)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
+
+### 05 / GitHub Activity
 
 <p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak" width="50%" /> &nbsp; &nbsp;
+  <img src="./profile/streak.svg" alt="GitHub contribution streak" width="60%" />
 </p>
 
 <p align="center">
-  <img
-    src="./profile/activity-graph.svg"
-    alt="GitHub Activity Graph"
-  />
+  <img src="./profile/activity-graph.svg" alt="GitHub contribution activity" width="100%" />
 </p>
 
-<div align="center">
-  <i><b>"Vision without execution is hallucination,<br/>Execution without a vision is just blind foolishness."</b></i>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=Atryee-Chatterjee&color=00ff00&style=flat-square" alt="Profile Views" />
-</div>
+---
+
+<p align="center">
+  <i>Less talking. More building. Better engineering.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Atryee-Chatterjee&color=808080&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
