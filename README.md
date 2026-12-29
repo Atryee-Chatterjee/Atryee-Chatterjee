@@ -14,33 +14,26 @@ BCA '27 · Kolkata, India
 ### 01 / Currently
 
 - Building: Real-time applications with WebSockets.
-- Exploring: System Design and Advanced Backend Architecture.
+- Exploring System Design, Backend Architecture and AL/ML.
 - Practising: Data Structures & Algorithms in Java.
-- Interested in: Full-stack engineering, AI-powered applications and scalable backend systems.
 
 ### 02 / Selected Builds
 
-**Zathura** — Full-stack Accommodation Platform
+**Zathura** — Full-stack Accommodation Platform with authentication, property management and location-based discovery.
 
-An accommodation booking platform with authentication, property management and location-based discovery.
-
-`Node.js` `Express` `MongoDB` `Mapbox`
+`Node.js` `Express` `MongoDB` `Mapbox` 
 
 [Live Demo](https://zathura.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/Zathura)
 
-**AskMeMaybe** — AI-Powered PDF Assistant
+**AskMeMaybe** — AI-powered PDF Question Answering RAG application that allows users to interact with PDF documents through NLP.  
 
-A Retrieval-Augmented Generation application that allows users to interact with PDF documents through natural language questions.
-
-`Python` `Flask` `FAISS` `LLaMA 3`
+`Python` `Flask` `FAISS` `LLaMA 3` 
 
 [Live Demo](https://askmemaybe.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/AskMeMaybe)
 
-**SpamNix** — Intelligent Spam Detection
+**SpamNix** —  Machine Learning Spam Detection that classifies messages using NLP and  ML algorithms. 
 
-A machine-learning application that classifies messages using natural language processing and traditional ML algorithms.
-
-`Python` `Flask` `Scikit-learn` `NLTK`
+`Python` `Flask` `Scikit-learn` `NLTK` ·
 
 [Live Demo](https://spamnix.onrender.com/) · [Source Code](https://github.com/Atryee-Chatterjee/SpamNix)
 
@@ -48,29 +41,16 @@ A machine-learning application that classifies messages using natural language p
 
 **Web Developer Associate — Travarsa Private Limited**
 
-*July 2025 – October 2025*
+*Jul – Oct 2025* · Top Performer Award
 
-- Developed web applications using Flask, PHP and WordPress.
-- Worked on API integration, frontend development and machine-learning-based applications.
-- Received the Top Performer Award.
+- Developed 6+ full-stack applications using Flask, PHP and WordPress, integrating REST APIs, responsive UIs and machine learning features.
+- Served as Point of Contact (POC), coordinating communication and collaboration between interns and mentors.
 
 ### 04 / Technologies
 
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react,tailwind)
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,python,php)
-
-**Languages & Databases**
-
-![Languages and Databases](https://skillicons.dev/icons?i=java,c,mongodb,mysql)
-
-**Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,flask,python,php,java,c,mongodb,mysql&perline=14" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express, Flask, Python, PHP, Java, C, MongoDB, and MySQL" />
+</div>
 
 ### 05 / GitHub Activity
 
