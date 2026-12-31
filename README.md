@@ -4,9 +4,9 @@
 
 I build web applications and explore how software engineering, backend systems and AI come together to solve real-world problems.
 
-BCA '27 •  Kolkata, India 
+<img align="right" width="450" src="./profile/streak.svg" alt="GitHub contribution streak" />
 
-<img align="right" width="440" src="./profile/streak.svg" alt="GitHub contribution streak" />
+BCA '27 •  Kolkata, India 
 
 [LinkedIn](https://www.linkedin.com/in/atryee-chatterjee/) •  [LeetCode](https://leetcode.com/u/Atryee_Chatterjee/) •  [YouTube](https://www.youtube.com/@AtryeeChatterjee) •  [Email](mailto:atryeechatterjee31@gmail.com)
 
@@ -17,7 +17,7 @@ BCA '27 •  Kolkata, India
 ### 01 / Currently
 - Building: Real-time applications with WebSockets.
 - Practising: Data Structures & Algorithms in Java.
-- Exploring: System Design and Advanced Backend Architecture.
+- Exploring: System Design, AI/ML and Advanced Backend Architecture.
 
 ### 02 / Selected Builds
 
