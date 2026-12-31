@@ -41,14 +41,13 @@ BCA '27 •  Kolkata, India
 - Developed 6+ full-stack applications using Flask, PHP and WordPress, integrating REST APIs, responsive UIs and machine learning features.
 - Served as Point of Contact (POC), coordinating communication and collaboration between interns and mentors.
 
-### 04 / Technologies
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,flask,python,php,java,c,mongodb,mysql&perline=14" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express, Flask, Python, PHP, Java, C, MongoDB, and MySQL" />
-</div>
-
-### 05 / GitHub Activity
+### 04 / GitHub Activity
 
 <p align="center">
   <img src="./profile/streak.svg" alt="GitHub contribution streak" width="55%" />
+</p>
+<p align="center">
+  <img src="./profile/tech-stack.png"
+       alt="My Technology Stack"
+       width="100%" />
 </p>
