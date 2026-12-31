@@ -14,9 +14,14 @@ BCA '27 •  Kolkata, India
 
 ### 01 / Currently
 
+<img align="right" width="440" src="./profile/streak.svg" alt="GitHub contribution streak" />
+
 - Building: Real-time applications with WebSockets.
-- Exploring System Design, Backend Architecture and AL/ML.
+- Exploring: System Design and Advanced Backend Architecture.
 - Practising: Data Structures & Algorithms in Java.
+- Interested in: Full-stack engineering, AI-powered applications and scalable backend systems.
+
+<br clear="right"/>
 
 ### 02 / Selected Builds
 
@@ -41,11 +46,6 @@ BCA '27 •  Kolkata, India
 - Developed 6+ full-stack applications using Flask, PHP and WordPress, integrating REST APIs, responsive UIs and machine learning features.
 - Served as Point of Contact (POC), coordinating communication and collaboration between interns and mentors.
 
-### 04 / GitHub Activity
-
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub contribution streak" width="55%" />
-</p>
 <p align="center">
   <img src="./profile/tech-stack.png"
        alt="My Technology Stack"
