@@ -21,8 +21,6 @@ BCA '27 •  Kolkata, India
 - Practising: Data Structures & Algorithms in Java.
 - Interested in: Full-stack engineering, AI-powered applications and scalable backend systems.
 
-<br clear="right"/>
-
 ### 02 / Selected Builds
 
 **Zathura** — Full-stack Accommodation Platform with authentication, property management and location-based discovery.
