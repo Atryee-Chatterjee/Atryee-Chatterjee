@@ -6,6 +6,8 @@ I build web applications and explore how software engineering, backend systems a
 
 BCA '27 •  Kolkata, India 
 
+<img align="right" width="440" src="./profile/streak.svg" alt="GitHub contribution streak" />
+
 [LinkedIn](https://www.linkedin.com/in/atryee-chatterjee/) •  [LeetCode](https://leetcode.com/u/Atryee_Chatterjee/) •  [YouTube](https://www.youtube.com/@AtryeeChatterjee) •  [Email](mailto:atryeechatterjee31@gmail.com)
 
 <p>
@@ -13,27 +15,23 @@ BCA '27 •  Kolkata, India
 </p>
 
 ### 01 / Currently
-
-<img align="right" width="440" src="./profile/streak.svg" alt="GitHub contribution streak" />
-
 - Building: Real-time applications with WebSockets.
 - Exploring: System Design and Advanced Backend Architecture.
 - Practising: Data Structures & Algorithms in Java.
-- Interested in: Full-stack engineering, AI-powered applications and scalable backend systems.
 
 ### 02 / Selected Builds
 
-**Zathura** — Full-stack Accommodation Platform with authentication, property management and location-based discovery.
+- **Zathura** — Full-stack Accommodation Platform with authentication, property management and location-based discovery.
 
-`Node.js` `Express` `MongoDB` `Mapbox` • [Live Demo](https://zathura.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/Zathura)
+  `Node.js` `Express` `MongoDB` `Mapbox` • [Live Demo](https://zathura.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/Zathura)
 
-**AskMeMaybe** — AI-powered PDF Question Answering RAG application that allows users to interact with PDF documents through NLP.  
+- **AskMeMaybe** — AI-powered PDF Q&A RAG application that allows users to interact with PDF documents through NLP.  
 
-`Python` `Flask` `FAISS` `LLaMA 3` • [Live Demo](https://askmemaybe.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/AskMeMaybe)
+  `Python` `Flask` `FAISS` `LLaMA 3` • [Live Demo](https://askmemaybe.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/AskMeMaybe)
 
-**SpamNix** —  Machine Learning Spam Detection that classifies messages using NLP and  ML algorithms. 
+- **SpamNix** —  Machine Learning Spam Detection that classifies messages using NLP and  ML algorithms. 
 
-`Python` `Flask` `Scikit-learn` `NLTK` • [Live Demo](https://spamnix.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/SpamNix)
+  `Python` `Flask` `Scikit-learn` `NLTK` • [Live Demo](https://spamnix.onrender.com/) • [Source Code](https://github.com/Atryee-Chatterjee/SpamNix)
 
 ### 03 / Experience
 
