@@ -6,7 +6,7 @@ I build web applications and explore how software engineering, backend systems a
 
 BCA '27 •  Kolkata, India 
 
-<img align="right" width="440" src="./profile/streak.svg" alt="GitHub contribution streak" />
+<img align="right" width="430" src="./profile/streak.svg" alt="GitHub contribution streak" />
 
 [LinkedIn](https://www.linkedin.com/in/atryee-chatterjee/) •  [LeetCode](https://leetcode.com/u/Atryee_Chatterjee/) •  [YouTube](https://www.youtube.com/@AtryeeChatterjee) •  [Email](mailto:atryeechatterjee31@gmail.com)
 
