@@ -17,11 +17,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      # GitHub Streak - Custom Orange Theme
+      # GitHub Streak - Custom Orange Theme (Borderless)
       - name: Generate GitHub Streak
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&background=0D1117&border=30363D&stroke=30363D&ring=F0883E&fire=F0883E&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0883E&sideLabels=F0F6FC&dates=8B949E&hide_border=false
+          options: user=${{ github.repository_owner }}&background=0D1117&stroke=0D1117&ring=F0883E&fire=F0883E&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=F0883E&sideLabels=F0F6FC&dates=8B949E&hide_border=true
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
